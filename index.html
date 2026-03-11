@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <style>
+        
+        body{
+           max-width: max-content;
+             }
+        form{
+            border: 3px solid black;
+            border-radius: 10px;
+            text-align: center;
+            text-transform: capitalize;
+            background-color: #1A2517;
+            color: white;
+            
+        }
+        input{
+            border-radius: 5px;
+            border-color:#5B0E14;
+            height: 25px;
+        }
+        select{
+            border-radius: 5px;
+            border-color: #5B0E14;
+             width: 175px;
+             height:25px ;
+             text-align: center;
+             text-transform: capitalize;
+        }
+        select option{
+            background-color: #1A2517;
+           
+        }
+        button{
+            border: none;
+             border-radius:5px ;
+             width: 100px;
+             color: white;
+        }
+        button:hover{
+            box-shadow:5px 5px 5px 5px    
+         }
+         a:hover,button{
+            color: #5B0E14;
+
+         }
+    </style>
+</head>
+<body>
+ 
+    <form action="informetion">
+        <legend>Formulario de cadastro</legend>
+        <label for="nome">nome completo</label><br>
+        <input type="text" id="nome" placeholder="nome completo"><br>
+        <label for="data">Data de Nascimento</label><br>
+        <input type="text" id="data" placeholder="dd/mm/aaaa"><br>
+        <label for="email">email</label><br>
+        <input type="email" placeholder="Exemplo@gmail.ac.mz"><br>
+        <label for="password">password</label><br>
+        <input type="password" placeholder="password"><br>
+        <a href="https://www.password.get">esqueceu a senha?</a><br>
+        <label for="sexo">Sexo</label><br>
+       <select name="sexo" id="sexo"><br>
+        <option value="masculino">masculino</option>
+        <option value="femenino">feminino</option>
+       </select><br>
+       <label for="etdocv">estado civil</label><br>
+       <select name="etdcv" id="etdcv">
+        <option value="solteiro\a">solteiro\a</option>
+        <option value="casado\a">casado\a</option>
+        <option value="divorciado\a">divorciado\a</option>
+        <option value="viuvo\a">viuvo\a</option>
+       </select> <br>
+       <button style="background-color: #acc8a2;" type="submit">submeter</button>
+       <button style="background-color: #2b0508;" type="reset">limpar</button>
+    </form>
+</body>
+</html>
